@@ -1,13 +1,15 @@
 {
+  "id": "/nextgen-ai-tools/",
   "name": "NextGen AI & Tools",
   "short_name": "NextGen Tools",
+  "description": "Free AI tools, PDF editors, photo utilities, and helpful web apps for everyday use.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#0078D7",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
